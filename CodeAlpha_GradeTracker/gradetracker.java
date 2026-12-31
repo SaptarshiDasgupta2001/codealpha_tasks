@@ -19,7 +19,7 @@ class Student {
     }
 }
 
-public class gradeTracker {
+public class gradetracker {
 
     public static void main(String[] args) {
 
